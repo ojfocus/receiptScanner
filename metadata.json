@@ -1,0 +1,5 @@
+{
+  "name": "Grocery Receipt Scanner",
+  "description": "Scan your grocery receipts to automatically extract items, dates, and totals. Track your spending over time with monthly, quarterly, and yearly overviews and categorized breakdowns.",
+  "requestFramePermissions": []
+}
